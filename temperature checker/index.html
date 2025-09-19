@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="converter-box">
+    <h1>🌡 Temperature Converter</h1>
+
+    <!-- Thermometer Icon -->
+    <div class="thermometer" id="thermometer">🌡️</div>
+
+    <input type="number" id="tempInput" placeholder="Enter temperature" oninput="convertTemp()">
+
+    <select id="unitSelect" onchange="convertTemp()">
+      <option value="celsius">Celsius</option>
+      <option value="fahrenheit">Fahrenheit</option>
+      <option value="kelvin">Kelvin</option>
+    </select>
+
+    <!-- Swap Button -->
+    <button onclick="swapUnits()">🔄 Swap Units</button>
+
+    <div class="result" id="result">Result will appear here</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
